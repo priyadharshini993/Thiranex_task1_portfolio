@@ -1,4 +1,4 @@
-Theranex Internship – Task 1
+Thiranex Internship – Task 1
 
 HTML5 Semantic Structure & Accessibility
 
